@@ -23,7 +23,8 @@ MIRROR_LATEST = "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mi
 
 def run_build(extra_args, out_path):
     cmd = [sys.executable, str(ROOT / "scripts" / "build_clash.py"),
-           "--country", "JP", "--tcp-only", "--out", str(out_path)] + extra_args
+           "--country", "JP", "--tcp-only", "--top-n", "16",
+           "--min-main", "6", "--out", str(out_path)] + extra_args
     proc = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
     sys.stderr.write(proc.stderr)
     if proc.returncode != 0:
