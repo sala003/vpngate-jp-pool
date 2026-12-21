@@ -1,8 +1,8 @@
-# VPN Gate JP backup pool - auto-generated 2026-12-21T05:33:29Z, do not edit manually
+# VPN Gate JP backup pool - auto-generated 2026-12-21T15:08:47Z, do not edit manually
 proxies:
-  - name: "JP-07-pubvpn-71-d25e"
+  - name: "JP-04-pubvpn-251-28d1"
     type: openvpn
-    server: 219.100.37.25
+    server: 219.100.37.223
     port: 443
     proto: tcp
     udp: false
@@ -91,9 +91,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-08-pubvpn-185-d55d"
+  - name: "JP-05-pubvpn-207-cecf"
     type: openvpn
-    server: 219.100.37.193
+    server: 219.100.37.167
     port: 443
     proto: tcp
     udp: false
@@ -182,9 +182,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-09-pubvpn-160-1a33"
+  - name: "JP-06-pubvpn-210-80da"
     type: openvpn
-    server: 219.100.37.124
+    server: 219.100.37.198
     port: 443
     proto: tcp
     udp: false
@@ -273,9 +273,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-10-pubvpn-133-b04e"
+  - name: "JP-07-pubvpn-163-41d4"
     type: openvpn
-    server: 219.100.37.91
+    server: 219.100.37.126
     port: 443
     proto: tcp
     udp: false
@@ -364,9 +364,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-11-pubvpn-182-dec0"
+  - name: "JP-08-pubvpn-220-7609"
     type: openvpn
-    server: 219.100.37.177
+    server: 219.100.37.221
     port: 443
     proto: tcp
     udp: false
@@ -455,9 +455,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-12-pubvpn-198-6fb9"
+  - name: "JP-09-pubvpn-218-cda4"
     type: openvpn
-    server: 219.100.37.178
+    server: 219.100.37.187
     port: 443
     proto: tcp
     udp: false
