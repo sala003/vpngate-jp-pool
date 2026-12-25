@@ -1,9 +1,9 @@
-# VPN Gate JP clean pool - auto-generated 2026-12-24T22:50:29Z, do not edit manually
+# VPN Gate JP clean pool - auto-generated 2026-12-25T05:55:57Z, do not edit manually
 proxies:
-  - name: "JP-01-vpn417812100-22e6"
+  - name: "JP-01-vpn319917391-5b6d"
     type: openvpn
-    server: 60.61.234.94
-    port: 1862
+    server: 121.107.15.233
+    port: 1646
     proto: tcp
     udp: false
     username: "vpn"
@@ -91,10 +91,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-02-laud-6f4d"
+  - name: "JP-02-vpn409188416-9eb3"
     type: openvpn
-    server: 115.179.206.241
-    port: 443
+    server: 153.177.140.106
+    port: 1929
     proto: tcp
     udp: false
     username: "vpn"
@@ -182,10 +182,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-03-vpn182621256-297c"
+  - name: "JP-03-vpn655036513-123a"
     type: openvpn
-    server: 131.213.90.186
-    port: 1517
+    server: 116.12.3.7
+    port: 1331
     proto: tcp
     udp: false
     username: "vpn"
@@ -273,10 +273,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-04-vpn579014654-253b"
+  - name: "JP-04-vpn184169581-05e3"
     type: openvpn
-    server: 114.183.19.32
-    port: 1411
+    server: 219.115.218.14
+    port: 1713
     proto: tcp
     udp: false
     username: "vpn"
@@ -364,10 +364,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-05-vpn538168028-8ebd"
+  - name: "JP-05-vpn790629726-d48b"
     type: openvpn
-    server: 58.188.113.188
-    port: 443
+    server: 123.1.46.156
+    port: 1880
     proto: tcp
     udp: false
     username: "vpn"
@@ -455,10 +455,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-06-vpn982001769-c55f"
+  - name: "JP-12-vpn110639311-4319"
     type: openvpn
-    server: 60.77.130.119
-    port: 1915
+    server: 106.153.16.152
+    port: 1764
     proto: tcp
     udp: false
     username: "vpn"
@@ -546,10 +546,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-07-vpn874367240-382d"
+  - name: "JP-13-vpn707710689-7d18"
     type: openvpn
-    server: 59.138.6.89
-    port: 1615
+    server: 121.107.80.58
+    port: 1536
     proto: tcp
     udp: false
     username: "vpn"
@@ -637,10 +637,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-14-vpn501671840-939a"
+  - name: "JP-14-vpn329987705-5680"
     type: openvpn
-    server: 119.83.242.105
-    port: 1285
+    server: 120.74.54.109
+    port: 1483
     proto: tcp
     udp: false
     username: "vpn"
@@ -728,10 +728,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-15-vpn392989032-6ad8"
+  - name: "JP-15-vpn385114327-645a"
     type: openvpn
-    server: 119.83.19.157
-    port: 1770
+    server: 121.3.173.85
+    port: 1797
     proto: tcp
     udp: false
     username: "vpn"
@@ -819,10 +819,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-16-vpn500578298-a50f"
+  - name: "JP-16-vpn379404050-9237"
     type: openvpn
-    server: 118.156.130.103
-    port: 1538
+    server: 221.44.227.125
+    port: 1611
     proto: tcp
     udp: false
     username: "vpn"
