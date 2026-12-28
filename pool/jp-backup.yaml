@@ -1,4 +1,4 @@
-# VPN Gate JP backup pool - auto-generated 2026-12-28T06:20:48Z, do not edit manually
+# VPN Gate JP backup pool - auto-generated 2026-12-28T22:24:39Z, do not edit manually
 proxies:
   - name: "JP-01-pubvpn-71-d25e"
     type: openvpn
@@ -91,9 +91,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-02-pubvpn-160-1a33"
+  - name: "JP-02-pubvpn-185-d55d"
     type: openvpn
-    server: 219.100.37.124
+    server: 219.100.37.193
     port: 443
     proto: tcp
     udp: false
@@ -182,9 +182,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-03-pubvpn-185-d55d"
+  - name: "JP-03-pubvpn-160-1a33"
     type: openvpn
-    server: 219.100.37.193
+    server: 219.100.37.124
     port: 443
     proto: tcp
     udp: false
@@ -364,9 +364,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-05-pubvpn-182-dec0"
+  - name: "JP-05-pubvpn-198-6fb9"
     type: openvpn
-    server: 219.100.37.177
+    server: 219.100.37.178
     port: 443
     proto: tcp
     udp: false
@@ -455,9 +455,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-06-pubvpn-198-6fb9"
+  - name: "JP-06-pubvpn-182-dec0"
     type: openvpn
-    server: 219.100.37.178
+    server: 219.100.37.177
     port: 443
     proto: tcp
     udp: false
